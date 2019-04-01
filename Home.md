@@ -2,4 +2,4 @@
 
 ## ACTIVIDADES CON ESCORNABOT
 
- [[/assets/mates1º_2.JPG]]
+ [[/assets/mates1º_2.jpg]]
