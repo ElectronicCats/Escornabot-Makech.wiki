@@ -2,8 +2,8 @@
 
 # ESCORNABOT MAKECH
 
-## Manual v0.1
+                    Manual v0.1
 
-## By
+                        By
 
- [[/assets/ECLOGO.png]]
+ ![](https://github.com/ElectronicCats/MeowMeow/wiki/assets/logo_ec.png)
