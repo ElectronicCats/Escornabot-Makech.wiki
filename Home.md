@@ -1,7 +1,7 @@
 [[/assets/escornabot.jpg]]
  # ESCORNABOT MAKECH
- Manual v0.1
+                    Manual v0.1
 
- By
+                        By
 
  [[/assets/ECLOGO.png]]
