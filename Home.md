@@ -1,5 +1,7 @@
-# ESCORNABOT 
+[[/assets/escornabot.jpg]]
+ # ESCORNABOT MAKECH
+ Manual v0.1
 
-## ACTIVIDADES CON ESCORNABOT
+ By
 
- [[/assets/mate.jpg]]
+ [[/assets/ECLOGO.jpg]]S
