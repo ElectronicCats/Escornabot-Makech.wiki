@@ -4,4 +4,4 @@
 
  By
 
- [[/assets/ECLOGO.jpg]]S
+ [[/assets/ECLOGO.png]]
