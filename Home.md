@@ -4,7 +4,14 @@
 
 Manual v0.1
 
+#### Agradecimientos Especiales
+Por su gran apoyo para lograr concretar este proyecto
 
+- *Pablo Rubio*
+- *@lobo_tic*
+- *David Cuartielles*
+
+**¡Gracias!**
 
 # License
 
