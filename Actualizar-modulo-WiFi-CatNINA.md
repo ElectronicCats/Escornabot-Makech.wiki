@@ -12,11 +12,11 @@ Haga clic en el siguiente enlace para descargar el último archivo .bin de nina-
 
 Si está utilizando macOS o Linux , ejecute el siguiente comando, reemplazándolo /dev/ttys6con el puerto serie de su placa y  NINA_W102-1.3.0con el archivo binario que está actualizando al ESP32.
 
-esptool.py --port /dev/ttyS6 --before no_reset --baud 115200 write_flash 0 NINA_W102-1.3.0.bin
+`esptool.py --port /dev/ttyS6 --before no_reset --baud 115200 write_flash 0 NINA_W102-1.3.0.bin`
 
 Si está utilizando Windows , ejecute el siguiente comando, reemplazándolo COM7con el puerto serie de su placa y  NINA_W102-1.3.0con el archivo binario que está actualizando al ESP32
 
-esptool.py --port COM7 --before no_reset --baud 115200 write_flash 0 NINA_W102-1.3.0.bin
+`esptool.py --port COM7 --before no_reset --baud 115200 write_flash 0 NINA_W102-1.3.0.bin`
 
 El comando debería detectar el ESP32 y tardará uno o dos minutos en cargar el firmware. El NeoPixel en su placa parpadeará y parpadeará a medida que se carga el firmware. 
 
